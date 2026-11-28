@@ -1,7 +1,8 @@
-name=input("enter your name:")
-usn=input("enter your usn:")
-collegename=input("enter your college name:")
-city=input("enter your city:")
+import sys
+name=sys.argv[1]
+usn=sys.argv[2]
+collegename=sys.argv[3]
+city=sys.argv[4]
 display=("student details")
 print(display)
 print("name:",name)
